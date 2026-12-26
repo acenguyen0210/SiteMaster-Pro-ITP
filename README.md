@@ -1,10 +1,12 @@
 # SiteMaster Pro 2026 — Bộ Công Cụ QA/QC & Quản Lý Dự Án Solar PV
 
-**Phiên bản mới nhất:** `v3.3.0`  
+**Phiên bản mới nhất:** `v3.4.0`  
 **Trang tải bản phát hành (Releases):** [https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)
 
-### Thay đổi nổi bật ở v3.3.0
-Tich hop kiem tra va cap nhat tu dong qua GitHub Releases ngay tren Ribbon SITEMASTER PRO.
+### Thay đổi nổi bật ở v3.4.0
+- Nâng cấp toàn diện Nhật Ký Thi Công V3.0 (CSDL 4 bảng, nén ảnh WIA + nhúng dự phòng Base64 khôi phục 3 tầng, mô tả ảnh đa dòng, kế thừa ngày mới, tìm kiếm tức thì & Bìa Word động).
+- Cho phép mở trực tiếp Cài Đặt Dự Án (bật/tắt TVGS/Khách hàng) ngay trong Nhật Ký Thi Công.
+- Bổ sung bộ cài đặt Windows dạng .exe (Wizard 5 bước hỗ trợ High-DPI 250%, có Thỏa thuận Bản quyền, bảo toàn dữ liệu nâng cấp & trình gỡ cài đặt chuẩn).
 
 ---
 
@@ -19,11 +21,16 @@ Tich hop kiem tra va cap nhat tu dong qua GitHub Releases ngay tren Ribbon SITEM
 ---
 
 ## Hướng dẫn cài đặt lần đầu
-1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Update_v3.3.0.zip`** (hoặc bộ cài đặt đầy đủ nếu được đính kèm).
-2. Giải nén tệp vừa tải về.
-3. Nhấn `Windows + R`, dán đường dẫn `%APPDATA%\Microsoft\AddIns` rồi nhấn `Enter`.
-4. Chép toàn bộ các tệp đã giải nén (`SiteMaster.xlam`, `QLVB_MiniTool.xlam`, các tệp `Template_*`, `SiteMaster_Projects.json`) vào thư mục vừa mở.
-5. Mở **Microsoft Excel** → **File** → **Options** → **Add-ins** → mục Manage chọn **Excel Add-ins** → **Go...** → tích chọn **`SiteMaster`** và **`QLVB_MiniTool`** → **OK**.
+### Cách 1: Cài đặt tự động bằng bộ cài `.exe` (Khuyến nghị)
+1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_2026_Setup_v3.4.0.exe`**.
+2. Nhấp đúp tệp `.exe` (nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway**).
+3. Đọc và tích chọn **Tôi đồng ý với các điều khoản bản quyền**, sau đó nhấn **Cài đặt Ngay**. Bộ cài tự động nạp Add-in, mở quyền Macro (Trusted Locations) và bảo toàn CSDL dự án + bản quyền hiện có.
+
+### Cách 2: Cài đặt thủ công bằng tệp `.zip`
+1. Tải tệp **`SiteMaster_Update_v3.4.0.zip`** tại mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và giải nén.
+2. Nhấn `Windows + R`, dán đường dẫn `%APPDATA%\Microsoft\AddIns` rồi nhấn `Enter`.
+3. Chép toàn bộ các tệp đã giải nén (`SiteMaster.xlam`, `QLVB_MiniTool.xlam`, các tệp `Template_*`, `SiteMaster_Projects.json`) vào thư mục vừa mở.
+4. Mở **Microsoft Excel** → **File** → **Options** → **Add-ins** → mục Manage chọn **Excel Add-ins** → **Go...** → tích chọn **`SiteMaster`** và **`QLVB_MiniTool`** → **OK**.
 
 ---
 
