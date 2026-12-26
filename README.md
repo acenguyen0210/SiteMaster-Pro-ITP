@@ -7,6 +7,7 @@
 - Nâng cấp Nhật Ký Thi Công V3.0 (CSDL 4 bảng, nén ảnh WIA + Base64, quản lý ảnh & mô tả đa dòng, lọc lịch sử, xuất PDF/Word bìa tự động).
 - Sửa nút Cài đặt dự án trong Nhật Ký Thi Công (mở trực tiếp bảng cấu hình đơn vị, thêm/bỏ Khách hàng/TVGS).
 - Bổ sung bộ cài đặt Windows GUI native (.exe) có màn hình Thỏa thuận bản quyền & gỡ cài đặt an toàn (tương thích DPI cao 100%-250%).
+- Tích hợp Tài liệu Hướng dẫn sử dụng chi tiết dạng HTML (100% offline, tra cứu nhanh, sơ đồ trực quan) kèm nút Hướng Dẫn ngay trên thanh Ribbon.
 
 ---
 
@@ -17,6 +18,7 @@
 - **Nghiệm thu & Xuất PDF hàng loạt:** Điều hướng hạng mục ITP, chèn ảnh phụ lục tự động dàn trang A4, xuất PDF chuẩn khổ A4 không cắt chữ ký.
 - **Quản lý văn bản & Tiện ích bảng tính:** Tích hợp QLVB, MyExcel Mini và các công cụ hỗ trợ kỹ sư trực tiếp trong Excel.
 - **Cập nhật 1-Click qua GitHub Releases:** Bấm nút **Cập Nhật** trên thanh công cụ để kiểm tra và tự động nâng cấp phiên bản mới nhất mà không mất dữ liệu dự án hay bản quyền.
+- **Tài liệu Hướng dẫn HTML tương tác (100% offline):** Tích hợp sẵn tệp `HUONG_DAN_SU_DUNG_SITEMASTER_PRO.html` (sơ đồ quy trình, bản đồ 9 nhóm Ribbon, FAQ, tìm kiếm nhanh) và mở trực tiếp bằng nút **`Hướng Dẫn`** trên tab `SITEMASTER PRO`.
 
 ---
 
