@@ -1,12 +1,12 @@
-# SiteMaster Pro 2026 — Bộ Công Cụ QA/QC & Quản Lý Dự Án Solar PV
+# SiteMaster Pro — Bộ Công Cụ QA/QC & Quản Lý Dự Án Solar PV
 
 **Phiên bản mới nhất:** `v3.4.0`  
 **Trang tải bản phát hành (Releases):** [https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)
 
 ### Thay đổi nổi bật ở v3.4.0
-- Nâng cấp toàn diện Nhật Ký Thi Công V3.0 (CSDL 4 bảng, nén ảnh WIA + nhúng dự phòng Base64 khôi phục 3 tầng, mô tả ảnh đa dòng, kế thừa ngày mới, tìm kiếm tức thì & Bìa Word động).
-- Cho phép mở trực tiếp Cài Đặt Dự Án (bật/tắt TVGS/Khách hàng) ngay trong Nhật Ký Thi Công.
-- Bổ sung bộ cài đặt Windows dạng .exe (Wizard 5 bước hỗ trợ High-DPI 250%, có Thỏa thuận Bản quyền, bảo toàn dữ liệu nâng cấp & trình gỡ cài đặt chuẩn).
+- Nâng cấp Nhật Ký Thi Công V3.0 (CSDL 4 bảng, nén ảnh WIA + Base64, quản lý ảnh & mô tả đa dòng, lọc lịch sử, xuất PDF/Word bìa tự động).
+- Sửa nút Cài đặt dự án trong Nhật Ký Thi Công (mở trực tiếp bảng cấu hình đơn vị, thêm/bỏ Khách hàng/TVGS).
+- Bổ sung bộ cài đặt Windows GUI native (.exe) có màn hình Thỏa thuận bản quyền & gỡ cài đặt an toàn (tương thích DPI cao 100%-250%).
 
 ---
 
@@ -22,7 +22,7 @@
 
 ## Hướng dẫn cài đặt lần đầu
 ### Cách 1: Cài đặt tự động bằng bộ cài `.exe` (Khuyến nghị)
-1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_2026_Setup_v3.4.0.exe`**.
+1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_Setup_v3.4.0.exe`**.
 2. Nhấp đúp tệp `.exe` (nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway**).
 3. Đọc và tích chọn **Tôi đồng ý với các điều khoản bản quyền**, sau đó nhấn **Cài đặt Ngay**. Bộ cài tự động nạp Add-in, mở quyền Macro (Trusted Locations) và bảo toàn CSDL dự án + bản quyền hiện có.
 
@@ -45,4 +45,4 @@
 ## Hỗ trợ kỹ thuật & Bản quyền
 - **Tác giả:** Kỹ sư Nguyễn Đức Thắng
 - **Hotline / Zalo:** 0962.228.783
-- **Email:** nguyenducthang.itp@gmail.com
+- **Email:** ducthang.nguyen0210@gmail.com
