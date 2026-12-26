@@ -4,9 +4,8 @@
 **Trang tải bản phát hành (Releases):** [https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)
 
 ### Thay đổi nổi bật ở v3.6.1
-- Chuẩn hóa tiêu đề mẫu ITP (loại bỏ 2026 và V2.6 cũ, đồng bộ phiên bản v3.6.1).
-- Sửa lỗi công thức tra cứu trạng thái 25 hạng mục trên HOME (mở rộng phạm vi đầy đủ, thêm huy hiệu màu pastel, chống #DIV/0!).
-- Nâng cấp toàn diện sheet DASBOARD: thay PivotTable lỗi bằng bảng phân cấp Excel Outline 25 hạng mục / 103 biên bản, sửa đếm trùng (206 hồ sơ MAT+CWI), chuẩn hóa Data Validation, làm mới 2 biểu đồ Doughnut đơn sắc nét, 5 KPI Cards, 6 huy hiệu màu pastel + Data Bar tiến độ và bố cục in A4 ngang.
+- **Tùy chỉnh bung rộng / thu gọn 3 nhóm tiện ích trên Ribbon (`↘` Dialog Box Launcher):** Thêm nút mũi tên góc dưới bên phải cho 3 nhóm **Quản Lý Văn Bản**, **MyExcel Mini**, và **Tiện Ích Bảng Tính** giúp chọn bung rộng 1 trong 3 nhóm trực tiếp lên thanh Ribbon trong khi 2 nhóm còn lại tự thu gọn thành 1 nút lớn xổ xuống (giữ đủ 100% tính năng con + nút bung nhanh 1-Click cuối menu, hoặc thu gọn cả 3 để tiết kiệm tối đa chiều ngang; tự lưu lựa chọn).
+- **Tối ưu Ribbon thông minh theo ngữ cảnh:** Tự ẩn/làm mờ các nhóm & nút không áp dụng ngoài file ITP/Nhật Ký/QLVB; đưa 25 tiện ích hay dùng ra 1-Click; gom trọn bộ 17 biên bản (gồm `INSRT`, `PVINV`, `PERAT`, `DASBOARD`, `MA_HANGMUC`, `MA_TAILIEU`) vào **Trọn Bộ Biên Bản**; gom gọn **Phụ Lục Hình Ảnh** & **Xuất Bản In Ấn** thành menu sổ dọc và **Tiện Ích Kỹ Sư** dạng lưới 2×3.
 
 ---
 
