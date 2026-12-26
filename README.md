@@ -1,11 +1,11 @@
 # SiteMaster Pro — Bộ Công Cụ QA/QC & Quản Lý Dự Án Solar PV
 
-**Phiên bản mới nhất:** `v3.4.1`  
+**Phiên bản mới nhất:** `v3.5.0`  
 **Trang tải bản phát hành (Releases):** [https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)
 
-### Thay đổi nổi bật ở v3.4.1
-- Sửa lỗi Type mismatch khi bấm Thêm ảnh hiện trường / Quét thư mục ảnh trong Nhật Ký Thi Công V3.0 (lỗi đánh giá UBound trên tham số captions bỏ trống trong VBA).
-- Sửa thêm 2 lỗi tiềm ẩn cùng nhóm khi bấm Tạo ngày mới (kế thừa) không truyền ngày và làm mới bảng Tổng hợp.
+### Thay đổi nổi bật ở v3.5.0
+- Nâng cấp Ribbon thông minh theo ngữ cảnh file đang mở: tự động ẩn các nhóm ITP/Thí nghiệm/Ảnh ITP khi làm việc ở Nhật Ký Thi Công, QLVB hoặc Excel thường; tự làm mờ các nút không áp dụng (VD: Cài Đặt Dự Án, Đồng Bộ Logo, Trang Chủ, Xuất Trọn Bộ PDF).
+- Đưa 15 tiện ích hay dùng nhất ra trực tiếp ngoài Ribbon (Đọc Số VNĐ, Merge Giữ Chữ, UnMerge & Fill, Xóa Dòng Trống, Tô Màu Trùng, Xóa Name Lỗi, SUM Dưới, Lọc & PDF, Loại Trùng, Tách Họ-Tên, Chụp Vùng, Ẩn/Hiện Dòng, Tìm/Lưu Văn Bản, Mở Đính Kèm) và tối ưu chiều ngang giúp các nhóm tiện ích không bị thu gọn.
 
 ---
 
@@ -22,12 +22,12 @@
 
 ## Hướng dẫn cài đặt lần đầu
 ### Cách 1: Cài đặt tự động bằng bộ cài `.exe` (Khuyến nghị)
-1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_Setup_v3.4.1.exe`**.
+1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_Setup_v3.5.0.exe`**.
 2. Nhấp đúp tệp `.exe` (nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway**).
 3. Đọc và tích chọn **Tôi đồng ý với các điều khoản bản quyền**, sau đó nhấn **Cài đặt Ngay**. Bộ cài tự động nạp Add-in, mở quyền Macro (Trusted Locations) và bảo toàn CSDL dự án + bản quyền hiện có.
 
 ### Cách 2: Cài đặt thủ công bằng tệp `.zip`
-1. Tải tệp **`SiteMaster_Update_v3.4.1.zip`** tại mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và giải nén.
+1. Tải tệp **`SiteMaster_Update_v3.5.0.zip`** tại mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và giải nén.
 2. Nhấn `Windows + R`, dán đường dẫn `%APPDATA%\Microsoft\AddIns` rồi nhấn `Enter`.
 3. Chép toàn bộ các tệp đã giải nén (`SiteMaster.xlam`, `QLVB_MiniTool.xlam`, các tệp `Template_*`, `SiteMaster_Projects.json`) vào thư mục vừa mở.
 4. Mở **Microsoft Excel** → **File** → **Options** → **Add-ins** → mục Manage chọn **Excel Add-ins** → **Go...** → tích chọn **`SiteMaster`** và **`QLVB_MiniTool`** → **OK**.
