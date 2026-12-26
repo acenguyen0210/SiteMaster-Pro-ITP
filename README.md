@@ -1,11 +1,11 @@
 # SiteMaster Pro — Bộ Công Cụ QA/QC & Quản Lý Dự Án Solar PV
 
-**Phiên bản mới nhất:** `v3.6.1`  
+**Phiên bản mới nhất:** `v3.6.2`  
 **Trang tải bản phát hành (Releases):** [https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)
 
-### Thay đổi nổi bật ở v3.6.1
-- **Tùy chỉnh bung rộng / thu gọn 3 nhóm tiện ích trên Ribbon (`↘` Dialog Box Launcher):** Thêm nút mũi tên góc dưới bên phải cho 3 nhóm **Quản Lý Văn Bản**, **MyExcel Mini**, và **Tiện Ích Bảng Tính** giúp chọn bung rộng 1 trong 3 nhóm trực tiếp lên thanh Ribbon trong khi 2 nhóm còn lại tự thu gọn thành 1 nút lớn xổ xuống (giữ đủ 100% tính năng con + nút bung nhanh 1-Click cuối menu, hoặc thu gọn cả 3 để tiết kiệm tối đa chiều ngang; tự lưu lựa chọn).
-- **Tối ưu Ribbon thông minh theo ngữ cảnh:** Tự ẩn/làm mờ các nhóm & nút không áp dụng ngoài file ITP/Nhật Ký/QLVB; đưa 25 tiện ích hay dùng ra 1-Click; gom trọn bộ 17 biên bản (gồm `INSRT`, `PVINV`, `PERAT`, `DASBOARD`, `MA_HANGMUC`, `MA_TAILIEU`) vào **Trọn Bộ Biên Bản**; gom gọn **Phụ Lục Hình Ảnh** & **Xuất Bản In Ấn** thành menu sổ dọc và **Tiện Ích Kỹ Sư** dạng lưới 2×3.
+### Thay đổi nổi bật ở v3.6.2
+- **Cơ chế tự động giãn dòng chống chồng chữ trên Nhật Ký Thi Công (`AutoFitDiaryRow` / `AutoFitAllDiaryRows`):** Tự đo chiều cao văn bản chuẩn pixel cho cả ô gộp (`MergeCells`) không phá khung, tự động giãn dòng ngay khi nhập/sửa ô, khi tải ngày cũ, tạo ngày mới, đồng bộ dự án, cập nhật `TONG_HOP` và trước khi xuất PDF; đồng thời tinh chỉnh độ rộng cột & chiều cao dòng mẫu `Template_NhatKyThiCong.xlsm`.
+- **Ẩn / bỏ hoàn toàn TVGS khi cài đặt dự án không có TVGS:** Tự động loại bỏ nhãn **TVGS / Tư vấn** trên tiêu đề Mục 8 (`A71`), dòng ý kiến (`A73`), tiêu đề chữ ký (`A74`) của Nhật Ký Thi Công, tự ẩn khối chữ ký TVGS trên bìa Word khi xuất sổ PDF, sửa lỗi tự bật lại `UseCustomer` khi nạp dự án không TVGS, và đồng bộ xóa dòng Khách hàng/TVGS trên toàn bộ 6 biểu mẫu thí nghiệm (`CONCRE`, `TORVS`, `LOATR`, `ELTOR`, `INSRT`, `PVINV`).
 
 ---
 
@@ -22,12 +22,12 @@
 
 ## Hướng dẫn cài đặt lần đầu
 ### Cách 1: Cài đặt tự động bằng bộ cài `.exe` (Khuyến nghị)
-1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_Setup_v3.6.1.exe`**.
+1. Truy cập mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và tải tệp **`SiteMaster_Pro_Setup_v3.6.2.exe`**.
 2. Nhấp đúp tệp `.exe` (nếu Windows SmartScreen cảnh báo, chọn **More info → Run anyway**).
 3. Đọc và tích chọn **Tôi đồng ý với các điều khoản bản quyền**, sau đó nhấn **Cài đặt Ngay**. Bộ cài tự động nạp Add-in, mở quyền Macro (Trusted Locations) và bảo toàn CSDL dự án + bản quyền hiện có.
 
 ### Cách 2: Cài đặt thủ công bằng tệp `.zip`
-1. Tải tệp **`SiteMaster_Update_v3.6.1.zip`** tại mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và giải nén.
+1. Tải tệp **`SiteMaster_Update_v3.6.2.zip`** tại mục **[Releases](https://github.com/acenguyen0210/SiteMaster-Pro-ITP/releases)** và giải nén.
 2. Nhấn `Windows + R`, dán đường dẫn `%APPDATA%\Microsoft\AddIns` rồi nhấn `Enter`.
 3. Chép toàn bộ các tệp đã giải nén (`SiteMaster.xlam`, `QLVB_MiniTool.xlam`, các tệp `Template_*`, `SiteMaster_Projects.json`) vào thư mục vừa mở.
 4. Mở **Microsoft Excel** → **File** → **Options** → **Add-ins** → mục Manage chọn **Excel Add-ins** → **Go...** → tích chọn **`SiteMaster`** và **`QLVB_MiniTool`** → **OK**.
