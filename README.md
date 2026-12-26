@@ -7,7 +7,8 @@
 - Nâng cấp Nhật Ký Thi Công V3.0 (CSDL 4 bảng, nén ảnh WIA + Base64, quản lý ảnh & mô tả đa dòng, lọc lịch sử, xuất PDF/Word bìa tự động).
 - Sửa nút Cài đặt dự án trong Nhật Ký Thi Công (mở trực tiếp bảng cấu hình đơn vị, thêm/bỏ Khách hàng/TVGS).
 - Bổ sung bộ cài đặt Windows GUI native (.exe) có màn hình Thỏa thuận bản quyền & gỡ cài đặt an toàn (tương thích DPI cao 100%-250%).
-- Tích hợp Tài liệu Hướng dẫn sử dụng chi tiết dạng HTML (100% offline, tra cứu nhanh, sơ đồ trực quan) kèm nút Hướng Dẫn ngay trên thanh Ribbon.
+- Tích hợp Tài liệu Hướng dẫn sử dụng chi tiết dạng HTML (100% offline) kèm nút Hướng Dẫn ngay trên thanh Ribbon.
+- Thêm chức năng tự động kiểm tra & cập nhật phiên bản mới khi mở Excel (1 lần/ngày, có nút bật/tắt trên menu Cập Nhật, hỗ trợ cả gói .zip và .exe).
 
 ---
 
@@ -17,7 +18,7 @@
 - **Quản lý dự án & Biểu mẫu chuẩn:** Khởi tạo nhanh mẫu ITP Solar PV, QLVB, Nhật ký thi công và đồng bộ CSDL dự án (`SiteMaster_Projects.json`).
 - **Nghiệm thu & Xuất PDF hàng loạt:** Điều hướng hạng mục ITP, chèn ảnh phụ lục tự động dàn trang A4, xuất PDF chuẩn khổ A4 không cắt chữ ký.
 - **Quản lý văn bản & Tiện ích bảng tính:** Tích hợp QLVB, MyExcel Mini và các công cụ hỗ trợ kỹ sư trực tiếp trong Excel.
-- **Cập nhật 1-Click qua GitHub Releases:** Bấm nút **Cập Nhật** trên thanh công cụ để kiểm tra và tự động nâng cấp phiên bản mới nhất mà không mất dữ liệu dự án hay bản quyền.
+- **Tự động cập nhật & 1-Click qua GitHub Releases:** Tự động kiểm tra bản mới mỗi ngày 1 lần khi mở Excel (có nút bật/tắt trong menu **Cập Nhật**) và nâng cấp an toàn mà không mất dữ liệu dự án hay bản quyền.
 - **Tài liệu Hướng dẫn HTML tương tác (100% offline):** Tích hợp sẵn tệp `HUONG_DAN_SU_DUNG_SITEMASTER_PRO.html` (sơ đồ quy trình, bản đồ 9 nhóm Ribbon, FAQ, tìm kiếm nhanh) và mở trực tiếp bằng nút **`Hướng Dẫn`** trên tab `SITEMASTER PRO`.
 
 ---
